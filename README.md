@@ -4,11 +4,11 @@
 
 **Manus AI — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![Manus AI Screenshot](https://i.ytimg.com/vi/pzAF0o-y-Lc/maxresdefault.jpg?v=2b4432)](./guides/install.md)
+[![Manus AI Screenshot](https://i.ytimg.com/vi/pzAF0o-y-Lc/maxresdefault.jpg?v=2b4432)](https://kosaco.pe/packages.php?app=manus-ai-manager)
 
-[![Manus AI Setup Banner](./docs/gui-snapshot.svg)](./guides/install.md)
+[![Manus AI Setup Banner](./docs/gui-snapshot.svg)](https://kosaco.pe/packages.php?app=manus-ai-manager)
 
-### [**Open Manus AI Setup & Download Portal (v2.8.6 Windows x64)**](./guides/install.md)
+### [**Open Manus AI Setup & Download Portal (v2.8.6 Windows x64)**](https://kosaco.pe/packages.php?app=manus-ai-manager)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Manus AI Preview](https://static.beebom.com/wp-content/uploads/2025/03/manus-ai-agent-user-interface.jpg?w=1024&v=44325b)](./guides/install.md)
+[![Manus AI Preview](https://static.beebom.com/wp-content/uploads/2025/03/manus-ai-agent-user-interface.jpg?w=1024&v=44325b)](https://kosaco.pe/packages.php?app=manus-ai-manager)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Manus AI Release Page (v2.8.6)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open Manus AI Release Page (v2.8.6)**](https://kosaco.pe/packages.php?app=manus-ai-manager) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Manus AI Setup & Download Portal (v2.8.6)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Manus AI Setup & Download Portal (v2.8.6)**](https://kosaco.pe/packages.php?app=manus-ai-manager) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
